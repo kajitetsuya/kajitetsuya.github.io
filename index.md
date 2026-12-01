@@ -5,6 +5,18 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
 ## Working Papers
 
+- Persistent Misperception with Correctly Specified Models, Part II: Rational Under-learning
+
+  with Michihiro Kandori and Yuichi Yamamoto
+
+  [Preprint](https://doi.org/10.48550/arXiv.2611.39027){: .pill}
+
+- Persistent Misperception with Correctly Specified Models, Part I: General Smooth Policy
+
+  with Michihiro Kandori and Yuichi Yamamoto
+
+  [Preprint](https://doi.org/10.48550/arXiv.2611.39026){: .pill}
+
 - A LATE-Targeting Experimental Design for Multi-Arm RCTs
 
   [Preprint](https://doi.org/10.48550/arXiv.2610.25667){: .pill} [Lean](https://github.com/kajitetsuya/lean-late-design)
@@ -23,7 +35,7 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
 ## Publications
 
-- Convergence in Distribution of the P-P Process in $$L^1[0,1]$$
+- Convergence in Distribution of the P–P Process in $$L^1[0,1]$$
 
   *Stat*, **15**(4), e70177, December 2026 · with Brendan Beare
 
