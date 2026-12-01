@@ -5,17 +5,17 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
 ## Working Papers
 
-- Persistent Misperception with Correctly Specified Models, Part I: General Smooth Policy
-
-  with Michihiro Kandori and Yuichi Yamamoto
-
-  [Preprint](https://doi.org/10.48550/arXiv.2611.39026){: .pill}
-
 - Persistent Misperception with Correctly Specified Models, Part II: Rational Under-learning
 
   with Michihiro Kandori and Yuichi Yamamoto
 
   [Preprint](https://doi.org/10.48550/arXiv.2611.39027){: .pill}
+
+- Persistent Misperception with Correctly Specified Models, Part I: General Smooth Policy
+
+  with Michihiro Kandori and Yuichi Yamamoto
+
+  [Preprint](https://doi.org/10.48550/arXiv.2611.39026){: .pill}
 
 - A LATE-Targeting Experimental Design for Multi-Arm RCTs
 
