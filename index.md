@@ -9,13 +9,13 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
   with Michihiro Kandori and Yuichi Yamamoto
 
-  [Preprint](https://doi.org/10.48550/arXiv.2611.39027){: .pill}
+  [Preprint](https://doi.org/10.48550/arXiv.2611.39027){: .pill} [Lean](https://github.com/kajitetsuya/lean-misperception)
 
 - Persistent Misperception with Correctly Specified Models, Part I: General Smooth Policy
 
   with Michihiro Kandori and Yuichi Yamamoto
 
-  [Preprint](https://doi.org/10.48550/arXiv.2611.39026){: .pill}
+  [Preprint](https://doi.org/10.48550/arXiv.2611.39026){: .pill} [Lean](https://github.com/kajitetsuya/lean-misperception)
 
 - A LATE-Targeting Experimental Design for Multi-Arm RCTs
 
