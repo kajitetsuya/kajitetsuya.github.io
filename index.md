@@ -57,7 +57,7 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
   *Japanese Economic Review*, **77**(2), 333–354, April 2026
 
-  [Article](https://doi.org/10.1007/s42973-026-00243-x){: .pill} [Lean](https://github.com/kajitetsuya/lean-hellinger) [Preprint](https://doi.org/10.48550/arXiv.2601.17860)
+  [Article](https://doi.org/10.1007/s42973-026-00243-x){: .pill} [Lean](https://github.com/kajitetsuya/lean-hellinger) [Preprint](https://doi.org/10.48550/arXiv.2601.17860) [2026 JER Best Article Award](https://link.springer.com/journal/42973/updates/54035814)
 
 - An Adversarial Approach to Structural Estimation
 
