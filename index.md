@@ -63,7 +63,7 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
   *Econometrica*, **91**(6), 2041–2063, November 2023 · with Elena Manresa and Guillaume Pouliot
 
-  [Article](https://doi.org/10.3982/ECTA18707){: .pill} [Supplement](https://www.econometricsociety.org/publications/econometrica/browse/2023/11/01/An-Adversarial-Approach-to-Structural-Estimation/supp/ecta200617-sup-0001-onlineappendix.pdf) [Code](https://doi.org/10.5281/zenodo.8310266) [Preprint](https://arxiv.org/abs/2007.06169v2) [CBR](https://review.chicagobooth.edu/economics/2020/article/can-automated-art-forgers-become-economists)
+  [Article](https://doi.org/10.3982/ECTA18707){: .pill} [Supplement](https://www.econometricsociety.org/publications/econometrica/browse/2023/11/01/An-Adversarial-Approach-to-Structural-Estimation/supp/ecta200617-sup-0001-onlineappendix.pdf) [Code](https://doi.org/10.5281/zenodo.8310266) [Preprint](https://arxiv.org/abs/2007.06169v2) [Chicago Booth Review](https://review.chicagobooth.edu/economics/2020/article/can-automated-art-forgers-become-economists)
 
 - Metropolis–Hastings via Classification
 
