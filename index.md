@@ -5,6 +5,12 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
 ## Working Papers
 
+- The integrated quantile process under heavy tails
+
+  with Brendan Beare
+
+  [Preprint](https://doi.org/10.48550/arXiv.2612.17959){: .pill} [Lean](https://github.com/kajitetsuya/lean-quantile-process)
+
 - Persistent Misperception with Correctly Specified Models, Part II: Rational Under-learning
 
   with Michihiro Kandori and Yuichi Yamamoto
