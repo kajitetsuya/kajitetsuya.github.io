@@ -5,6 +5,12 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
 ## Working Papers
 
+- The Integrated Quantile Process under Heavy Tails
+
+  with Brendan Beare
+
+  [Preprint](https://doi.org/10.48550/arXiv.2612.17959){: .pill} [Lean](https://github.com/kajitetsuya/lean-quantile-process)
+
 - Persistent Misperception with Correctly Specified Models, Part II: Rational Under-learning
 
   with Michihiro Kandori and Yuichi Yamamoto
@@ -39,13 +45,13 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
   *Stat*, **15**(4), e70177, December 2026 · with Brendan Beare
 
-  [Article](https://doi.org/10.1002/sta4.70177){: .pill} [Preprint](https://doi.org/10.48550/arXiv.2601.18390)
+  [Article](https://doi.org/10.1002/sta4.70177){: .pill} [Lean](https://github.com/kajitetsuya/lean-quantile-process) [Preprint](https://doi.org/10.48550/arXiv.2601.18390)
 
 - A Necessary and Sufficient Condition for Convergence in Distribution of Quantile Process in $$L^1(0,1)$$
 
   *Bernoulli*, accepted, 2026 · with Brendan Beare
 
-  [Article](https://www.e-publications.org/ims/submission/BEJ/user/submissionFile/70042?confirm=eb014f0b){: .pill} [Preprint](https://doi.org/10.48550/arXiv.2502.01254)
+  [Article](https://www.e-publications.org/ims/submission/BEJ/user/submissionFile/70042?confirm=eb014f0b){: .pill} [Lean](https://github.com/kajitetsuya/lean-quantile-process) [Preprint](https://doi.org/10.48550/arXiv.2502.01254)
 
 - Why Do the Elderly Save? Using Health Shocks to Uncover Bequest Motives
 
@@ -57,13 +63,13 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
   *Japanese Economic Review*, **77**(2), 333–354, April 2026
 
-  [Article](https://doi.org/10.1007/s42973-026-00243-x){: .pill} [Lean](https://github.com/kajitetsuya/lean-hellinger) [Preprint](https://doi.org/10.48550/arXiv.2601.17860)
+  [Article](https://doi.org/10.1007/s42973-026-00243-x){: .pill} [Lean](https://github.com/kajitetsuya/lean-hellinger) [Preprint](https://doi.org/10.48550/arXiv.2601.17860) [2026 JER Best Article Award](https://link.springer.com/journal/42973/updates/54035814)
 
 - An Adversarial Approach to Structural Estimation
 
   *Econometrica*, **91**(6), 2041–2063, November 2023 · with Elena Manresa and Guillaume Pouliot
 
-  [Article](https://doi.org/10.3982/ECTA18707){: .pill} [Supplement](https://www.econometricsociety.org/publications/econometrica/browse/2023/11/01/An-Adversarial-Approach-to-Structural-Estimation/supp/ecta200617-sup-0001-onlineappendix.pdf) [Code](https://doi.org/10.5281/zenodo.8310266) [Preprint](https://arxiv.org/abs/2007.06169v2) [CBR](https://review.chicagobooth.edu/economics/2020/article/can-automated-art-forgers-become-economists)
+  [Article](https://doi.org/10.3982/ECTA18707){: .pill} [Supplement](https://www.econometricsociety.org/publications/econometrica/browse/2023/11/01/An-Adversarial-Approach-to-Structural-Estimation/supp/ecta200617-sup-0001-onlineappendix.pdf) [Code](https://doi.org/10.5281/zenodo.8310266) [Lean](https://github.com/kajitetsuya/lean-adversarial) [Preprint](https://arxiv.org/abs/2007.06169v2) [Chicago Booth Review](https://review.chicagobooth.edu/economics/2020/article/can-automated-art-forgers-become-economists)
 
 - Metropolis–Hastings via Classification
 
