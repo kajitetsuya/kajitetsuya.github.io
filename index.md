@@ -5,7 +5,7 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
 ## Working Papers
 
-- The integrated quantile process under heavy tails
+- The Integrated Quantile Process under Heavy Tails
 
   with Brendan Beare
 
