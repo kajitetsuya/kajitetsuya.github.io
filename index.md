@@ -93,7 +93,7 @@ I am Associate Professor of Econometrics and Statistics at the University of Chi
 
   *Econometrica*, **89**(2), 733–763, March 2021
 
-  [Article](https://doi.org/10.3982/ECTA16413){: .pill} [Code](https://www.econometricsociety.org/content/supplement-theory-weak-identification-semiparametric-models) [Preprint](https://doi.org/10.48550/arXiv.1908.10478)
+  [Article](https://doi.org/10.3982/ECTA16413){: .pill} [Code](https://www.econometricsociety.org/content/supplement-theory-weak-identification-semiparametric-models) [Lean](https://github.com/kajitetsuya/lean-weak-identification) [Preprint](https://doi.org/10.48550/arXiv.1908.10478)
 
 - Extremal Quantile Regression
 
